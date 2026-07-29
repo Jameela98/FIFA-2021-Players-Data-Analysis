@@ -597,22 +597,22 @@ This repository contains the following files:
 
 ### 1️⃣ Overview
 
-![Overview](Images/Overview.png)
+![Overview](Overview.png)
 
 ---
 
 ### 2️⃣ Player Performance
 
-![Player Performance](Images/Player%20Performance.png)
+![Player Performance](PlayerPerformance.png)
 
 ---
 
 ### 3️⃣ Market Analysis
 
-![Market Analysis](Images/Market%20Analysis.png)
+![Market Analysis](Market%20Analysis.png)
 
 ---
 
 ### 4️⃣ Scouting
 
-![Scouting](Images/Scouting.png)
+![Scouting](Scouting.png)
